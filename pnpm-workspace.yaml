@@ -1,0 +1,6 @@
+storeDir: .pnpm-store
+onlyBuiltDependencies:
+  - esbuild
+confirmModulesPurge: false
+allowBuilds:
+  esbuild: true
