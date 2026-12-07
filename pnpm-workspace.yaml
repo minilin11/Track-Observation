@@ -4,3 +4,5 @@ onlyBuiltDependencies:
 confirmModulesPurge: false
 allowBuilds:
   esbuild: true
+packages:
+  - "."
